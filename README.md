@@ -4,20 +4,6 @@ Fine-tuning open speech models on Zurich German: a TTS model that reads Standard
 
 Status: iteration 1. The TTS fine-tune works (preferred over the base model in 43 of 55 blind pairs). The speech-to-speech fine-tunes did not work yet, and the report explains why.
 
-## Results
-
-| Experiment | Base model | Data | Result |
-|---|---|---|---|
-| TTS | VoxCPM2 | ~600h | LoRA preferred in 43 of 55 blind A/B pairs (1 base, 5 ties). Real recordings still win 6 of 6 |
-| STS, base model | Haru-4B | none | Real time on an RTX 4090: 24 ms mean, 26 ms p95 per 133 ms frame. Understands Zurich German (5 of 5) but speaks it poorly (2.5 of 5) |
-| STS, fine-tunes | Haru-4B + LoRA | ~70h two-speaker conversation | 4 attempts, all negative. Details in [eval/REPORT.md](eval/REPORT.md) |
-
-## What didn't work, and what it taught
-
-- A LoRA trained only with teacher forcing never sees its own output. The STS model lost German as soon as it ran free (S4–S4d).
-- Adding a loss term that copies the live sampler made the model go silent (S4b): the one-step output collapsed toward the mean latent.
-- Normalizing numbers in the labels at training time gave no audible gain over normalizing at inference. Writing times as words did help (9 of 9).
-
 ## What's here
 
 ```
