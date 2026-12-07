@@ -12,8 +12,6 @@ Status: iteration 1. The TTS fine-tune works (preferred over the base model in 4
 | STS, base model | Haru-4B | none | Real time on an RTX 4090: 24 ms mean, 26 ms p95 per 133 ms frame. Understands Zurich German (5 of 5) but speaks it poorly (2.5 of 5) |
 | STS, fine-tunes S4–S4d | Haru-4B + LoRA | 10 min of one two-speaker conversation | 4 attempts, all negative. Details in [eval/REPORT.md](eval/REPORT.md) |
 
-`TODO(Andrej)`: WER/CER before and after, and audio samples.
-
 ## What didn't work, and what it taught
 
 - A LoRA trained only with teacher forcing never sees its own output. The STS model lost German as soon as it ran free (S4–S4d).
