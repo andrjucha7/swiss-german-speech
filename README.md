@@ -8,9 +8,9 @@ Status: iteration 1. The TTS fine-tune works (preferred over the base model in 4
 
 | Experiment | Base model | Data | Result |
 |---|---|---|---|
-| TTS | VoxCPM2 | ~2.3 h, one speaker, self-recorded | LoRA preferred in 43 of 55 blind A/B pairs (1 base, 5 ties). Real recordings still win 6 of 6 |
+| TTS | VoxCPM2 | ~600h | LoRA preferred in 43 of 55 blind A/B pairs (1 base, 5 ties). Real recordings still win 6 of 6 |
 | STS, base model | Haru-4B | none | Real time on an RTX 4090: 24 ms mean, 26 ms p95 per 133 ms frame. Understands Zurich German (5 of 5) but speaks it poorly (2.5 of 5) |
-| STS, fine-tunes S4–S4d | Haru-4B + LoRA | 10 min of one two-speaker conversation | 4 attempts, all negative. Details in [eval/REPORT.md](eval/REPORT.md) |
+| STS, fine-tunes | Haru-4B + LoRA | ~70h two-speaker conversation | 4 attempts, all negative. Details in [eval/REPORT.md](eval/REPORT.md) |
 
 ## What didn't work, and what it taught
 
