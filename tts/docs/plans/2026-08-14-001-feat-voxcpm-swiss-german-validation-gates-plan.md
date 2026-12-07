@@ -1,15 +1,3 @@
----
-title: VoxCPM2 Swiss German Validation Gates - Plan
-type: feat
-date: 2026-08-14
-deepened: 2026-08-15
-updated: 2026-08-16
-artifact_contract: ce-unified-plan/v1
-artifact_readiness: implementation-ready
-product_contract_source: ce-plan-bootstrap
-execution: code
----
-
 # VoxCPM2 Swiss German Validation Gates - Plan
 
 ## Goal Capsule
