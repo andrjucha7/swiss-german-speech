@@ -1,0 +1,38 @@
+{
+  "s1-1_speaker_a_hochdeutsch": {
+    "persona": "Arbeitskollege in einem Zürcher Team, locker, direkt",
+    "name": "speaker_a",
+    "gender": "male",
+    "backchannel": "mid",
+    "other_name": "speaker_b",
+    "relationship": "Arbeitskollege",
+    "situation": "Die beiden Arbeitskollegen planen die Prioritäten für nächste Woche. Sie reden Hochdeutsch, locker und direkt, mit Fragen und Zwischenbemerkungen von beiden Seiten."
+  },
+  "s1-2_speaker_b_hochdeutsch": {
+    "persona": "Arbeitskollege in einem Zürcher Team, locker, direkt",
+    "name": "speaker_b",
+    "gender": "male",
+    "backchannel": "mid",
+    "other_name": "speaker_a",
+    "relationship": "Arbeitskollege",
+    "situation": "Die beiden Arbeitskollegen planen die Prioritäten für nächste Woche. Sie reden Hochdeutsch, locker und direkt, mit Fragen und Zwischenbemerkungen von beiden Seiten."
+  },
+  "s1-3_speaker_a_zueritueuetsch": {
+    "persona": "Arbeitskollege in einem Zürcher Team, locker, direkt",
+    "name": "speaker_a",
+    "gender": "male",
+    "backchannel": "mid",
+    "other_name": "speaker_b",
+    "relationship": "Arbeitskollege",
+    "situation": "Die beiden Arbeitskollegen reden über ihre Pläne fürs Wochenende und tauschen einen Restaurant-Tipp aus. Sie reden Zürichdeutsch, locker und direkt, mit Fragen und Zwischenbemerkungen von beiden Seiten."
+  },
+  "s1-4_speaker_b_zueritueuetsch": {
+    "persona": "Arbeitskollege in einem Zürcher Team, locker, direkt",
+    "name": "speaker_b",
+    "gender": "male",
+    "backchannel": "mid",
+    "other_name": "speaker_a",
+    "relationship": "Arbeitskollege",
+    "situation": "Die beiden Arbeitskollegen reden über ihre Pläne fürs Wochenende und tauschen einen Restaurant-Tipp aus. Sie reden Zürichdeutsch, locker und direkt, mit Fragen und Zwischenbemerkungen von beiden Seiten."
+  }
+}

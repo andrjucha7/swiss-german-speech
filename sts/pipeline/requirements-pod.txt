@@ -1,0 +1,10 @@
+# S2 pod environment, installed by start_s2.sh into /workspace/venv-s2.
+# The venv uses the image's torch 2.8 / CUDA 12.8 (--system-site-packages),
+# so these lines must not pull another torch.
+numpy>=1.26,<2
+pyannote.audio[separation]==3.3.2
+deepfilternet==0.5.6
+speechmos==0.0.1.1
+# speechmos imports librosa but does not declare it.
+librosa>=0.10,<0.12
+onnxruntime==1.20.1

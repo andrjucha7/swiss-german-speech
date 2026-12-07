@@ -1,0 +1,13 @@
+# The image's torch stack (runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404).
+# pip sees these through --system-site-packages and keeps them; without the
+# pins the resolver pulls torch 2.15 for CUDA 13, which the image cannot run.
+torch==2.8.0
+torchaudio==2.8.0
+torchvision==0.23.0
+# pyannote.audio 3.3.2 calls hf_hub_download(use_auth_token=...), which
+# huggingface_hub 1.0 removed. transformers 5 needs huggingface_hub >= 1.
+huggingface_hub>=0.23,<1.0
+transformers<5
+# pyannote.audio 3.3.2 passes use_auth_token to speechbrain's from_hparams;
+# speechbrain 1.1 forwards it to Pretrained.__init__, which rejects it.
+speechbrain>=1.0,<1.1

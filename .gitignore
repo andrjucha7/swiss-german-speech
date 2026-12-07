@@ -1,0 +1,28 @@
+# secrets and local settings
+.env*
+!.env.example
+*.sops.*
+*.tfstate*
+
+# data and audio never go in this repository
+data/*
+!data/README.md
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.mp4
+*.npy
+*.pt
+*.safetensors
+checkpoints/
+out/
+logs/
+*.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.DS_Store

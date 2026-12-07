@@ -1,0 +1,39 @@
+id	set	category	text	reference
+tgt_0003	nw	heldout	Passt es Ihnen am Montag?	data/clips/tgt_0003.wav
+tgt_0030	nw	heldout	Dann sehen wir uns also am Freitag.	data/clips/tgt_0030.wav
+tgt_0045	nw	heldout	Geht es auch nächsten Montag um halb vier?	data/clips/tgt_0045.wav
+tgt_0048	nw	heldout	Geht es auch nächsten Dienstag um zehn?	data/clips/tgt_0048.wav
+tgt_0064	nw	heldout	Grüezi Frau Meier, schön, dass Sie anrufen.	data/clips/tgt_0064.wav
+tgt_0104	nw	heldout	Danke vielmals, Herr Ferreira, und einen schönen Tag noch.	data/clips/tgt_0104.wav
+tgt_0116	nw	heldout	Frau Bernasconi, Ihr Termin ist am Montag um zwei.	data/clips/tgt_0116.wav
+tgt_0129	nw	heldout	Herrn Egli erreichen Sie am Sonntag wieder.	data/clips/tgt_0129.wav
+nw_wd01	nw	weekday_new	Bis Montag sollte alles erledigt sein.	
+nw_wd02	nw	weekday_new	Ab nächstem Montag gelten neue Öffnungszeiten.	
+nw_wd03	nw	weekday_new	Bis Dienstag sollte alles erledigt sein.	
+nw_wd04	nw	weekday_new	Ab nächstem Dienstag gelten neue Öffnungszeiten.	
+nw_wd05	nw	weekday_new	Bis Mittwoch sollte alles erledigt sein.	
+nw_wd06	nw	weekday_new	Ab nächstem Mittwoch gelten neue Öffnungszeiten.	
+nw_wd07	nw	weekday_new	Bis Donnerstag sollte alles erledigt sein.	
+nw_wd08	nw	weekday_new	Ab nächstem Donnerstag gelten neue Öffnungszeiten.	
+nw_wd09	nw	weekday_new	Bis Freitag sollte alles erledigt sein.	
+nw_wd10	nw	weekday_new	Ab nächstem Freitag gelten neue Öffnungszeiten.	
+nw_wd11	nw	weekday_new	Bis Samstag sollte alles erledigt sein.	
+nw_wd12	nw	weekday_new	Ab nächstem Samstag gelten neue Öffnungszeiten.	
+nw_wd13	nw	weekday_new	Bis Sonntag sollte alles erledigt sein.	
+nw_wd14	nw	weekday_new	Ab nächstem Sonntag gelten neue Öffnungszeiten.	
+nw_seen01	nw	name_seen	Frau Hürlimann hat heute Morgen schon angerufen.	
+nw_seen02	nw	name_seen	Können Sie Herrn Bösch bitte ausrichten, dass das Paket da ist?	
+nw_seen03	nw	name_seen	Ich schaue kurz nach, ob Herr Wüthrich am Sonntag Zeit hat.	
+nw_seen04	nw	name_seen	Der Rückruf von Herrn Ferreira kommt am Mittwoch um neun.	
+nw_seen05	nw	name_seen	Herr Kovačević hat heute Morgen schon angerufen.	
+nw_seen06	nw	name_seen	Können Sie Frau Schärer bitte ausrichten, dass das Paket da ist?	
+nw_seen07	nw	name_seen	Ich schaue kurz nach, ob Frau Yilmaz am Freitag Zeit hat.	
+nw_seen08	nw	name_seen	Der Rückruf von Frau Lüthi kommt am Montag um neun.	
+nw_unseen01	nw	name_unseen	Frau Zürcher hat heute Morgen schon angerufen.	
+nw_unseen02	nw	name_unseen	Können Sie Herrn Bachofner bitte ausrichten, dass das Paket da ist?	
+nw_unseen03	nw	name_unseen	Ich schaue kurz nach, ob Frau Hasler am Sonntag Zeit hat.	
+nw_unseen04	nw	name_unseen	Der Rückruf von Herrn Wyss kommt am Mittwoch um neun.	
+nw_unseen05	nw	name_unseen	Herr Bianchi hat heute Morgen schon angerufen.	
+nw_unseen06	nw	name_unseen	Können Sie Frau Morina bitte ausrichten, dass das Paket da ist?	
+nw_unseen07	nw	name_unseen	Ich schaue kurz nach, ob Herr Petrović am Freitag Zeit hat.	
+nw_unseen08	nw	name_unseen	Der Rückruf von Frau Costa kommt am Montag um neun.	

@@ -1,0 +1,70 @@
+id	set	category	text	reference
+base_0092	base	chshift	Kannst du kurz die Katze füttern, während ich mich um das Kind kümmere?	data/clips/base_0092.wav
+base_0127	base	chshift	Ich muss zuerst noch das Kind abholen, dann komme ich.	data/clips/base_0127.wav
+base_0154	base	chshift	Der Enkel ist heute krank und bleibt zu Hause.	data/clips/base_0154.wav
+base_0209	base	chshift	Die Kanne steht noch in der Küche.	data/clips/base_0209.wav
+base_0214	base	chshift	Ich habe die Karten im Korb neben der Küchentür gelassen.	data/clips/base_0214.wav
+base_0225	base	chshift	Der Kragen an dieser Jacke ist mir zu eng.	data/clips/base_0225.wav
+base_0259	base	chshift	Bevor der Kollege aus der Kirchgasse kommt, muss ich noch die Kleider zusammenlegen.	data/clips/base_0259.wav
+base_0287	base	chshift	Bevor der Kollege aus der Kirchgasse kommt, muss ich noch den Kessel aufsetzen.	data/clips/base_0287.wav
+base_0318	base	vowels	Die Wohnung im dritten Stock steht schon lange leer.	data/clips/base_0318.wav
+base_0349	base	vowels	Die Blumen im Garten blühen schon.	data/clips/base_0349.wav
+base_0424	base	vowels	Mein Bruder hat einen neuen Stuhl gekauft.	data/clips/base_0424.wav
+base_0450	base	contractions	Sie hat heute ein Kissen bekommen.	data/clips/base_0450.wav
+base_0454	base	contractions	Wir brauchen noch einen Teppich für Christian Vogel.	data/clips/base_0454.wav
+base_0507	base	contractions	Ich habe eine Vase für Claudia Baumann in die Stube gelegt.	data/clips/base_0507.wav
+base_0617	base	contractions	Beat Moser hat heute einen Termin bekommen.	data/clips/base_0617.wav
+base_0630	base	contractions	Ich habe heute einen Ordner gebraucht.	data/clips/base_0630.wav
+base_0640	base	verbs	Hans Gerber war heute nicht erreichbar.	data/clips/base_0640.wav
+base_0699	base	verbs	Sabine Hofer ist am Samstag nicht zu Hause gewesen.	data/clips/base_0699.wav
+base_0731	base	verbs	Monika Zimmermann hat sich noch nicht zurückgemeldet.	data/clips/base_0731.wav
+base_0792	base	verbs	Wir haben Sabine Hofer am Samstag nicht erreicht.	data/clips/base_0792.wav
+base_0797	base	verbs	Andrea Meier hat das leider nicht gewusst.	data/clips/base_0797.wav
+base_0843	base	particles	Etwa um 19.30 Uhr kommt der Zug.	data/clips/base_0843.wav
+base_0890	base	particles	Etwa um 19.00 Uhr kommt der Zug.	data/clips/base_0890.wav
+base_0932	base	particles	Etwa um 16.30 Uhr kommt der Zug.	data/clips/base_0932.wav
+base_0959	base	particles	Das habe ich schon fast wieder vergessen.	data/clips/base_0959.wav
+base_1008	base	numbers	Wir öffnen um 19.45 Uhr.	data/clips/base_1008.wav
+base_1024	base	numbers	Sie zahlt monatlich 64.80 Franken.	data/clips/base_1024.wav
+base_1107	base	numbers	Wir waren 3 Personen.	data/clips/base_1107.wav
+base_1113	base	numbers	Der Zug fährt um 18.15 Uhr ab.	data/clips/base_1113.wav
+base_1127	base	numbers	Sie zahlt monatlich 293 Franken.	data/clips/base_1127.wav
+base_1187	base	numbers	Die Kundennummer lautet 542054.	data/clips/base_1187.wav
+base_1223	base	numbers	Der Termin ist um 13.30 Uhr.	data/clips/base_1223.wav
+base_1234	base	numbers	Die Adresse ist Kirchgasse 41, 2725 Uster.	data/clips/base_1234.wav
+base_1269	base	numbers	Die Uhr zeigt schon 16.00 Uhr.	data/clips/base_1269.wav
+base_1368	base	numbers	Wir waren 15 Personen.	data/clips/base_1368.wav
+base_1403	base	numbers	Das kostet 423 Franken.	data/clips/base_1403.wav
+base_1407	base	numbers	Am 10. März haben wir geschlossen.	data/clips/base_1407.wav
+base_1498	base	prosody	Wo genau ist der Termin: bei uns oder bei Ihnen?	data/clips/base_1498.wav
+base_1517	base	prosody	Kommen Sie am Sonntag oder am Mittwoch?	data/clips/base_1517.wav
+base_1612	base	prosody	Wollen Sie den Termin um 16.30 Uhr oder um 12.30 Uhr?	data/clips/base_1612.wav
+base_1618	base	prosody	Kommen Sie am Montag oder am Mittwoch?	data/clips/base_1618.wav
+base_1661	base	prosody	Passt es Ihnen besser am Samstag oder am Dienstag?	data/clips/base_1661.wav
+dom_0032	dom	greeting	Grüezi, danke, dass Sie bei der Velowerkstatt Frei angerufen haben.	data/clips/dom_0032.wav
+dom_0110	dom	greeting	Guten Abend, Sie erreichen die Gärtnerei Lüthi.	data/clips/dom_0110.wav
+dom_0128	dom	greeting	Guten Tag, Sie sind verbunden mit der Bäckerei Steiner.	data/clips/dom_0128.wav
+dom_0148	dom	greeting	Grüezi, hier ist die Metzgerei Frei, was kann ich für Sie tun?	data/clips/dom_0148.wav
+dom_0174	dom	greeting	Willkommen beim Kundendienst vom Hotel Rössli, mit wem habe ich das Vergnügen?	data/clips/dom_0174.wav
+dom_0189	dom	greeting	Grüezi, Sie sind beim Coiffeur-Salon Vögeli gelandet.	data/clips/dom_0189.wav
+dom_0323	dom	identity	Ist Ihre Telefonnummer noch 000 791 73 92?	data/clips/dom_0323.wav
+dom_0376	dom	identity	Sind Sie am 16. September geboren?	data/clips/dom_0376.wav
+dom_0385	dom	identity	Ihre Kundennummer lautet also 803578, ist das korrekt?	data/clips/dom_0385.wav
+dom_0410	dom	identity	Ihre Kundennummer lautet also 565882, ist das korrekt?	data/clips/dom_0410.wav
+dom_0433	dom	identity	Ist Ihre Telefonnummer noch 000 252 18 48?	data/clips/dom_0433.wav
+dom_0434	dom	identity	Sind Sie am 24. März geboren?	data/clips/dom_0434.wav
+dom_0439	dom	identity	Sind Sie am 8. August geboren?	data/clips/dom_0439.wav
+dom_0441	dom	identity	Habe ich Ihren Namen richtig verstanden: Thomas Frei?	data/clips/dom_0441.wav
+dom_0496	dom	identity	Habe ich Ihren Namen richtig verstanden: Hans Gerber?	data/clips/dom_0496.wav
+dom_0649	dom	scheduling	Ich möchte meinen Termin am 20. April gern absagen.	data/clips/dom_0649.wav
+dom_0679	dom	scheduling	Der Termin am 6. September ist um 14.00 Uhr angesetzt.	data/clips/dom_0679.wav
+dom_0681	dom	scheduling	Für die Steuererklärung hätte ich am Montag noch etwas frei.	data/clips/dom_0681.wav
+dom_0736	dom	scheduling	Können Sie mir eine Bestätigung für den 20. September per SMS schicken?	data/clips/dom_0736.wav
+tgt_0003	tgt	weekday	Passt es Ihnen am Montag?	data/clips/tgt_0003.wav
+tgt_0030	tgt	weekday	Dann sehen wir uns also am Freitag.	data/clips/tgt_0030.wav
+tgt_0045	tgt	weekday_time	Geht es auch nächsten Montag um halb 4?	data/clips/tgt_0045.wav
+tgt_0048	tgt	weekday_time	Geht es auch nächsten Dienstag um 10 Uhr?	data/clips/tgt_0048.wav
+tgt_0064	tgt	name	Grüezi Frau Meier, schön, dass Sie anrufen.	data/clips/tgt_0064.wav
+tgt_0104	tgt	name	Danke vielmals, Herr Ferreira, und einen schönen Tag noch.	data/clips/tgt_0104.wav
+tgt_0116	tgt	name_weekday	Frau Bernasconi, Ihr Termin ist am Montag um 14 Uhr.	data/clips/tgt_0116.wav
+tgt_0129	tgt	name_weekday	Herrn Egli erreichen Sie am Sonntag wieder.	data/clips/tgt_0129.wav

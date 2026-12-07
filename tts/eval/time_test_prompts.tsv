@@ -1,0 +1,10 @@
+id	set	category	text	reference
+base_0843	base	particles	Etwa um halb acht kommt der Zug.	data/clips/base_0843.wav
+base_0890	base	particles	Etwa um sieben kommt der Zug.	data/clips/base_0890.wav
+base_0932	base	particles	Etwa um halb fünf kommt der Zug.	data/clips/base_0932.wav
+base_1008	base	numbers	Wir öffnen um Viertel vor acht.	data/clips/base_1008.wav
+base_1113	base	numbers	Der Zug fährt um Viertel nach sechs ab.	data/clips/base_1113.wav
+base_1223	base	numbers	Der Termin ist um halb zwei.	data/clips/base_1223.wav
+base_1269	base	numbers	Die Uhr zeigt schon vier.	data/clips/base_1269.wav
+base_1612	base	prosody	Wollen Sie den Termin um halb fünf oder um halb eins?	data/clips/base_1612.wav
+dom_0679	dom	scheduling	Der Termin am 6. September ist um zwei angesetzt.	data/clips/dom_0679.wav
